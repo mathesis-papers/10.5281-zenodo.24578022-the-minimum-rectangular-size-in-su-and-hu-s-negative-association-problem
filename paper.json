@@ -28,9 +28,9 @@
         "name": "Wenlin Zhang"
       }
     ],
-    "concept_doi": null,
+    "concept_doi": "10.5281/zenodo.24578022",
     "current_version": 2,
-    "doi": null,
+    "doi": "10.5281/zenodo.24578023",
     "lean_source": {
       "revision": "1549f86b82c5c0f472980f839c8ee8a737d2e2a1",
       "url": "https://github.com/the-omega-institute/trureturing/blob/1549f86b82c5c0f472980f839c8ee8a737d2e2a1/D5/S3/Analytic/Probability/FiniteNegativeRegression.lean#L929"
