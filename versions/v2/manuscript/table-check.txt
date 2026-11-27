@@ -1,0 +1,19 @@
+Upper sets in dimensions 1, 2, 3, including empty and full: 4 20 980
+Su and Hu Table 4.1: 81 positive atoms, rectangular size 81, total weight 99999.
+Block sizes (1, 1): 72 strict inequalities.
+Block sizes (1, 2): 648 strict inequalities.
+Block sizes (1, 3): 1512 strict inequalities.
+Block sizes (2, 1): 648 strict inequalities.
+Block sizes (2, 2): 2916 strict inequalities.
+Block sizes (3, 1): 11736 strict inequalities.
+Full NRD: 17532 positive slacks; minimum 3958.
+Witness weights: 39649, 39649, 15732; indicator covariance: 1141067/9999800001.
+Corner-deleted table: 79 positive atoms, rectangular size 81, total weight 99997.
+Block sizes (1, 1): 72 strict inequalities.
+Block sizes (1, 2): 648 strict inequalities.
+Block sizes (1, 3): 1512 strict inequalities.
+Block sizes (2, 1): 648 strict inequalities.
+Block sizes (2, 2): 2916 strict inequalities.
+Block sizes (3, 1): 11736 strict inequalities.
+Full NRD: 17532 positive slacks; minimum 3958.
+Witness weights: 39648, 39648, 15731; indicator covariance: 1088903/9999400009.

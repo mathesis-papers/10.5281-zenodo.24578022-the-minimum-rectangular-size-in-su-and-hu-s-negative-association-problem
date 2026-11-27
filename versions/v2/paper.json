@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 65085,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "2767f28bf178437d22e2e651cf55dbf293394b842d802b1f0adc7a1a457b78a6",
+      "sha256": "2767f28bf178437d22e2e651cf55dbf293394b842d802b1f0adc7a1a457b78a6"
+    },
+    "source": {
+      "bytes": 9372,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e698ade27179969c4301034d33fdc6f1e8d191cb866099d0703fbbdf28a06065",
+      "sha256": "e698ade27179969c4301034d33fdc6f1e8d191cb866099d0703fbbdf28a06065"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The minimum total rectangular size left undetermined by Su and Hu in Remark 4.7 (arXiv:2609.23313v1, p. 12) is 81 for a finite law with full negative regression dependence that is not negatively associated. Below 81, every covariance test has a block of at most eight states, which cannot witness positive covariance even with zero masses. Su and Hu's Table 4.1 attains 81, and every example at this size has four nonconstant ternary marginals. Deleting the two corner atoms of Table 4.1 gives an example with 79 positive atoms, an upper bound for the separate support-size question.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "lean_source": {
+      "revision": "1549f86b82c5c0f472980f839c8ee8a737d2e2a1",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/1549f86b82c5c0f472980f839c8ee8a737d2e2a1/D5/S3/Analytic/Probability/FiniteNegativeRegression.lean#L929"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 65085,
+      "sha256": "2767f28bf178437d22e2e651cf55dbf293394b842d802b1f0adc7a1a457b78a6",
+      "url": "/api/v1/collected-papers/su-hu-2026-minimum-rectangular-size/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-27T12:38:18.526533900Z",
+    "record": "su-hu-2026-minimum-rectangular-size",
+    "repository_name": "su-hu-2026-minimum-rectangular-size",
+    "source": {
+      "bytes": 9372,
+      "sha256": "e698ade27179969c4301034d33fdc6f1e8d191cb866099d0703fbbdf28a06065",
+      "url": "/api/v1/collected-papers/su-hu-2026-minimum-rectangular-size/files/source?version=2"
+    },
+    "title": "The minimum rectangular size in Su and Hu's negative-association problem",
+    "versions": [
+      {
+        "previous_version": null,
+        "published_on": "2026-11-27T12:38:18.526533900Z",
+        "revision": "2",
+        "version": 2
+      }
+    ],
+    "work": "su-hu-2026-minimum-rectangular-size"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "su-hu-2026-minimum-rectangular-size",
+  "revision": 2,
+  "problem_ids": ["su-hu-2026-minimum-rectangular-size"],
+  "topic": "Minimum marginal rectangular size for a full-NRD law that fails negative association",
+  "title": "The minimum rectangular size in Su and Hu's negative-association problem",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "The minimum total rectangular size left undetermined by Su and Hu in Remark 4.7 (arXiv:2609.23313v1, p. 12) is 81 for a finite law with full negative regression dependence that is not negatively associated. Below 81, every covariance test has a block of at most eight states, which cannot witness positive covariance even with zero masses. Su and Hu's Table 4.1 attains 81, and every example at this size has four nonconstant ternary marginals. Deleting the two corner atoms of Table 4.1 gives an example with 79 positive atoms, an upper bound for the separate support-size question.",
+  "summary": "Lean declarations establish the lower bound, the three-bit upper-set bound, and attainment by Su and Hu's Table 4.1. Written proofs cover the witness-shape restrictions and the 79-atom construction. Integer arithmetic verifies full negative regression and the positive covariance witnesses for both tables.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/1549f86b82c5c0f472980f839c8ee8a737d2e2a1/D5/S3/Analytic/Probability/FiniteNegativeRegression.lean#L929"
+}
